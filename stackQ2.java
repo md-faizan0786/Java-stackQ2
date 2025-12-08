@@ -19,7 +19,9 @@ public class stackQ2{
     }
 
     public static void main(String[] args) {
-        String str = "faizan";
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a string to reverse:" );
+        String str = sc.nextLine() ;
         String result = reverseString(str);
         System.out.println(result);
     }
